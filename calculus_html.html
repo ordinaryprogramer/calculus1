@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<title>미적분 시각화</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div id="container">
+
+    <div id="sidebar">
+
+        <h2>미적분 시각화</h2>
+
+        <input
+            type="text"
+            id="functionInput"
+            placeholder="예: x^2"
+        >
+
+        <button id="drawBtn">
+            그래프 생성
+        </button>
+
+        <button id="derivativeBtn">
+            미분 모드
+        </button>
+
+        <button id="integralBtn">
+            적분 모드
+        </button>
+
+        <hr>
+
+        <p>x : <span id="xValue">-</span></p>
+        <p>y : <span id="yValue">-</span></p>
+        <p>f'(x) : <span id="slopeValue">-</span></p>
+
+        <hr>
+
+        <label>a</label>
+        <input type="number" id="aValue">
+
+        <label>b</label>
+        <input type="number" id="bValue">
+
+        <button id="integrateBtn">
+            적분 실행
+        </button>
+
+        <p>면적 :
+            <span id="areaValue">
+                -
+            </span>
+        </p>
+
+    </div>
+
+    <canvas id="graphCanvas"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
